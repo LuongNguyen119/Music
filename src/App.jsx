@@ -41,7 +41,7 @@ const RAW = [
 
 const playlist = RAW.map((item) => ({
   ...item,
-  src: "/" + item.file.split("/").map(encodeURIComponent).join("/"),
+  src: item.file.split("/").map(encodeURIComponent).join("/"),
   album: "Single",
 }));
 
